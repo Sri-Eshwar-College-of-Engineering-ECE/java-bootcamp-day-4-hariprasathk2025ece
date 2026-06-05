@@ -1,0 +1,123 @@
+PROGRAM-1
+class Student {
+    String name;
+    int rollNo;
+
+    Student(String n, int r) {
+        name = n;
+        rollNo = r;
+    }
+
+    void display() {
+        System.out.println("Name: " + name + ", Roll No: " + rollNo);
+    }
+
+    public static void main(String[] args) {
+        Student s1 = new Student("Arun", 101);
+        Student s2 = new Student("Priya", 102);
+        s1.display();
+        s2.display();
+    }
+}
+
+PROGRAM-2
+
+
+class Employee {
+    String employeeName;
+    static int count = 0;
+
+    Employee(String name) {
+        employeeName = name;
+        count++;
+    }
+
+    public static void main(String[] args) {
+        Employee e1 = new Employee("Ravi");
+        Employee e2 = new Employee("Meena");
+        Employee e3 = new Employee("Kumar");
+        System.out.println("Total Employees: " + Employee.count);
+    }
+}
+
+
+PROGRAM-3
+
+class Car {
+    String brand;
+    double price;
+    static String company = "ABC Motors";
+
+    Car(String b, double p) {
+        brand = b;
+        price = p;
+    }
+
+    void display() {
+        System.out.println("Company: " + company + ", Brand: " + brand + ", Price: " + price);
+    }
+
+    public static void main(String[] args) {
+        Car c1 = new Car("Swift", 650000);
+        Car c2 = new Car("Nexon", 900000);
+        Car c3 = new Car("Creta", 1200000);
+        c1.display();
+        c2.display();
+        c3.display();
+    }
+}
+
+
+
+PROGRAM-4
+
+class BankAccount {
+    int accountNumber;
+    double balance;
+    static String bankName = "State Bank";
+
+    BankAccount(int acc, double bal) {
+        accountNumber = acc;
+        balance = bal;
+    }
+
+    void display() {
+        System.out.println("Bank: " + bankName + ", Account No: " + accountNumber + ", Balance: " + balance);
+    }
+
+    public static void main(String[] args) {
+        BankAccount a1 = new BankAccount(1001, 50000);
+        BankAccount a2 = new BankAccount(1002, 75000);
+        a1.display();
+        a2.display();
+    }
+}
+
+
+
+PROGRAM-5
+class Product {
+    int productId;
+    String productName;
+    static int totalProducts = 0;
+
+    Product(int id, String name) {
+        productId = id;
+        productName = name;
+        totalProducts++;
+    }
+
+    void display() {
+        System.out.println("ID: " + productId + ", Name: " + productName);
+    }
+
+    public static void main(String[] args) {
+        Product p1 = new Product(1, "Laptop");
+        Product p2 = new Product(2, "Phone");
+        Product p3 = new Product(3, "Tablet");
+        p1.display();
+        p2.display();
+        p3.display();
+        System.out.println("Total Products: " + Product.totalProducts);
+    }
+}
